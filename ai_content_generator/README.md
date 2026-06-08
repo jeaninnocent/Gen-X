@@ -87,7 +87,7 @@ git clone https://github.com/jeaninnocent/Gen-X
 ### 📂 Accéder au projet
 
 ```bash
-cd smartreco_ai
+cd Gen-x
 ```
 
 ### 📦 Installer les dépendances
@@ -95,36 +95,6 @@ cd smartreco_ai
 ```bash
 pip install -r requirements.txt
 ```
-
----
-
-## ▶️ Exécution
-
-### 👥 Génération des données
-
-```bash
-python src/generate_data.py
-```
-
-### 📈 Analyse des données
-
-```bash
-python src/analysis.py
-```
-
-### 🧠 Génération des recommandations
-
-```bash
-python src/recommender.py
-```
-
-### 📊 Visualisation des résultats
-
-```bash
-python src/visualization.py
-```
-
----
 
 ## 📁 Résultats attendus
 
@@ -149,7 +119,7 @@ Après exécution du projet :
 Membres :
 
 - 👤 **OUATTARA INNOCENT**
-- 👤 **KONE N'GAZANA MOAHMED**
+- 👤 **KONE N'GAZANA MOHAMED**
 
 ---
 
