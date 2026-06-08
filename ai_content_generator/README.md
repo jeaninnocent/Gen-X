@@ -149,7 +149,7 @@ Après exécution du projet :
 Membres :
 
 - 👤 **OUATTARA INNOCENT**
-- 👤 **KONE N'GAZANA MOAHMED**
+- 👤 **KONE N'GAZANA MOHAMED**
 
 ---
 
