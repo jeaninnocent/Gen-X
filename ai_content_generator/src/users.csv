@@ -1,0 +1,1001 @@
+name,age,interest,activity_log
+Kouka Elie 0,29,cinema,regarde tutoriel Python
+Marc Konan 1,40,cinema,regarde video IA
+Kouka Elie 2,44,technologie,ecoute musique coupé decalé
+Kouka Elie 3,20,gaming,regarde video IA
+Yao Serge 4,20,musique,regarde video IA
+Yao Serge 5,46,gaming,commande garba
+Jean Ouattara 6,36,technologie,regarde video fitness
+Marc Konan 7,41,cinema,regarde video fitness
+Yao Serge 8,18,voyage,regarde tutoriel Python
+N'Dri Kevin 9,24,gaming,regarde tutoriel Python
+Yao Serge 10,58,fitness,commande garba
+Kouka Elie 11,47,fitness,ecoute musique coupé decalé
+Yao Serge 12,53,technologie,ecoute musique coupé decalé
+Marc Konan 13,39,fitness,commande garba
+N'Dri Kevin 14,31,cuisine,regarde video fitness
+Yao Serge 15,45,lecture,regarde tutoriel Python
+Marc Konan 16,59,gaming,regarde tutoriel Python
+Kouassi David 17,48,gaming,achete casque audio
+Kouka Elie 18,60,lecture,regarde video fitness
+Yao Serge 19,39,gaming,commande garba
+Marc Konan 20,39,fitness,achete livre
+Yao Serge 21,43,cuisine,ecoute musique coupé decalé
+Bamba Ibrahim 22,54,voyage,achete casque audio
+Koffi Arnaud 23,26,musique,ecoute musique coupé decalé
+Jean Ouattara 24,42,technologie,regarde video IA
+Koffi Arnaud 25,26,cinema,like article tech
+Marc Konan 26,32,musique,achete casque audio
+Jean Ouattara 27,51,technologie,regarde video IA
+N'Dri Kevin 28,50,fitness,regarde video fitness
+Kouka Elie 29,52,technologie,achete livre
+Koffi Arnaud 30,49,voyage,like article tech
+Marc Konan 31,42,voyage,commande garba
+Yao Serge 32,26,musique,achete livre
+Bamba Ibrahim 33,42,musique,like article tech
+Kouka Elie 34,19,musique,achete livre
+Marc Konan 35,30,voyage,like article tech
+Bamba Ibrahim 36,37,gaming,commande garba
+N'Dri Kevin 37,59,lecture,regarde video IA
+Kouassi David 38,49,musique,like article tech
+Koffi Arnaud 39,25,cuisine,ecoute musique coupé decalé
+Kouka Elie 40,35,musique,regarde video fitness
+Kouassi David 41,55,voyage,like article tech
+N'Dri Kevin 42,36,fitness,like article tech
+Kouka Elie 43,60,voyage,achete casque audio
+N'Dri Kevin 44,57,cinema,commande garba
+Kouassi David 45,31,musique,achete livre
+Jean Ouattara 46,19,lecture,regarde video fitness
+N'Dri Kevin 47,54,fitness,like article tech
+N'Dri Kevin 48,43,cuisine,regarde video IA
+Yao Serge 49,60,fitness,achete livre
+Kouka Elie 50,58,cinema,regarde video IA
+N'Dri Kevin 51,53,voyage,regarde video IA
+Marc Konan 52,55,lecture,achete livre
+Kouka Elie 53,53,cuisine,regarde video fitness
+N'Dri Kevin 54,22,gaming,achete casque audio
+Kouassi David 55,47,cuisine,achete casque audio
+N'Dri Kevin 56,35,cinema,achete casque audio
+N'Dri Kevin 57,25,technologie,achete livre
+Yao Serge 58,26,lecture,like article tech
+N'Dri Kevin 59,29,voyage,achete casque audio
+Kouassi David 60,19,cuisine,regarde tutoriel Python
+Yao Serge 61,40,cinema,regarde video fitness
+Marc Konan 62,46,gaming,like article tech
+N'Dri Kevin 63,22,voyage,commande garba
+N'Dri Kevin 64,39,technologie,achete livre
+Kouassi David 65,40,musique,commande garba
+Bamba Ibrahim 66,56,gaming,ecoute musique coupé decalé
+N'Dri Kevin 67,50,gaming,regarde video fitness
+Koffi Arnaud 68,58,voyage,regarde tutoriel Python
+Bamba Ibrahim 69,55,cinema,regarde video IA
+Yao Serge 70,39,gaming,regarde tutoriel Python
+Bamba Ibrahim 71,50,musique,achete casque audio
+Kouassi David 72,38,lecture,achete casque audio
+Koffi Arnaud 73,50,cinema,regarde video IA
+Bamba Ibrahim 74,30,fitness,commande garba
+N'Dri Kevin 75,46,cuisine,ecoute musique coupé decalé
+N'Dri Kevin 76,43,fitness,regarde tutoriel Python
+Marc Konan 77,49,musique,ecoute musique coupé decalé
+N'Dri Kevin 78,25,fitness,regarde video IA
+Jean Ouattara 79,24,lecture,regarde tutoriel Python
+N'Dri Kevin 80,20,cuisine,regarde video IA
+Jean Ouattara 81,55,cuisine,regarde video fitness
+Yao Serge 82,37,voyage,regarde tutoriel Python
+Marc Konan 83,27,voyage,like article tech
+Kouassi David 84,45,technologie,regarde tutoriel Python
+N'Dri Kevin 85,29,technologie,commande garba
+Marc Konan 86,60,gaming,achete casque audio
+Yao Serge 87,29,cuisine,regarde tutoriel Python
+Marc Konan 88,45,musique,achete casque audio
+N'Dri Kevin 89,45,fitness,regarde tutoriel Python
+Bamba Ibrahim 90,34,voyage,ecoute musique coupé decalé
+Kouka Elie 91,26,voyage,achete casque audio
+Koffi Arnaud 92,47,cuisine,regarde video IA
+Kouassi David 93,53,cinema,achete livre
+Kouassi David 94,33,cuisine,commande garba
+Koffi Arnaud 95,57,fitness,regarde video IA
+N'Dri Kevin 96,58,cinema,achete casque audio
+Kouka Elie 97,30,voyage,achete livre
+Kouka Elie 98,56,fitness,achete casque audio
+Kouassi David 99,32,cuisine,regarde video fitness
+Bamba Ibrahim 100,60,cinema,like article tech
+Koffi Arnaud 101,27,musique,achete livre
+Marc Konan 102,38,musique,commande garba
+Kouka Elie 103,25,technologie,regarde video fitness
+Kouka Elie 104,43,cuisine,regarde tutoriel Python
+Koffi Arnaud 105,34,gaming,regarde tutoriel Python
+Bamba Ibrahim 106,49,fitness,achete casque audio
+Marc Konan 107,36,voyage,like article tech
+Yao Serge 108,51,cinema,achete livre
+Marc Konan 109,46,voyage,regarde tutoriel Python
+Kouassi David 110,43,gaming,like article tech
+Kouassi David 111,27,musique,regarde video IA
+Koffi Arnaud 112,30,fitness,regarde tutoriel Python
+N'Dri Kevin 113,41,voyage,achete livre
+Kouassi David 114,47,cuisine,commande garba
+Kouka Elie 115,57,cinema,ecoute musique coupé decalé
+Bamba Ibrahim 116,30,lecture,regarde video fitness
+Jean Ouattara 117,50,lecture,ecoute musique coupé decalé
+Bamba Ibrahim 118,42,technologie,achete casque audio
+Koffi Arnaud 119,55,lecture,regarde video fitness
+Kouassi David 120,48,cinema,ecoute musique coupé decalé
+Bamba Ibrahim 121,22,technologie,achete casque audio
+N'Dri Kevin 122,27,technologie,like article tech
+Bamba Ibrahim 123,48,cuisine,achete livre
+N'Dri Kevin 124,52,lecture,ecoute musique coupé decalé
+Yao Serge 125,23,voyage,like article tech
+Yao Serge 126,30,lecture,regarde video fitness
+Bamba Ibrahim 127,58,lecture,ecoute musique coupé decalé
+Kouassi David 128,30,cinema,achete livre
+N'Dri Kevin 129,31,musique,like article tech
+Yao Serge 130,55,lecture,regarde tutoriel Python
+N'Dri Kevin 131,30,musique,regarde video fitness
+Yao Serge 132,22,gaming,regarde video fitness
+Kouassi David 133,41,cinema,regarde tutoriel Python
+Marc Konan 134,32,technologie,regarde video IA
+Bamba Ibrahim 135,25,technologie,regarde video IA
+Bamba Ibrahim 136,38,cinema,regarde tutoriel Python
+Jean Ouattara 137,48,musique,regarde video IA
+Koffi Arnaud 138,21,fitness,regarde video IA
+Marc Konan 139,58,cinema,regarde video IA
+Kouassi David 140,55,voyage,achete casque audio
+Koffi Arnaud 141,24,technologie,like article tech
+N'Dri Kevin 142,55,cuisine,achete casque audio
+Bamba Ibrahim 143,22,cinema,achete livre
+Jean Ouattara 144,23,cinema,regarde tutoriel Python
+Marc Konan 145,46,voyage,achete casque audio
+Yao Serge 146,43,voyage,commande garba
+Yao Serge 147,32,cinema,achete casque audio
+N'Dri Kevin 148,57,musique,ecoute musique coupé decalé
+Jean Ouattara 149,54,fitness,like article tech
+Kouka Elie 150,49,technologie,regarde tutoriel Python
+Koffi Arnaud 151,45,cinema,regarde video fitness
+N'Dri Kevin 152,42,gaming,ecoute musique coupé decalé
+Bamba Ibrahim 153,34,musique,regarde video fitness
+Kouka Elie 154,27,gaming,commande garba
+Bamba Ibrahim 155,40,lecture,like article tech
+Yao Serge 156,42,lecture,regarde tutoriel Python
+Bamba Ibrahim 157,24,lecture,achete casque audio
+Yao Serge 158,36,cuisine,achete livre
+Marc Konan 159,23,musique,like article tech
+Kouka Elie 160,20,gaming,commande garba
+Jean Ouattara 161,33,voyage,ecoute musique coupé decalé
+Bamba Ibrahim 162,48,lecture,achete casque audio
+Bamba Ibrahim 163,39,cinema,commande garba
+Bamba Ibrahim 164,20,technologie,achete casque audio
+Yao Serge 165,18,gaming,regarde video fitness
+Jean Ouattara 166,39,technologie,regarde video IA
+Yao Serge 167,40,cuisine,commande garba
+Kouassi David 168,23,fitness,ecoute musique coupé decalé
+Jean Ouattara 169,29,fitness,like article tech
+Koffi Arnaud 170,47,technologie,regarde tutoriel Python
+Yao Serge 171,36,lecture,commande garba
+Jean Ouattara 172,28,cinema,achete livre
+Kouassi David 173,55,lecture,ecoute musique coupé decalé
+Kouka Elie 174,28,technologie,commande garba
+Kouassi David 175,42,musique,regarde tutoriel Python
+Kouassi David 176,21,technologie,regarde video IA
+Kouka Elie 177,27,technologie,regarde video IA
+Kouassi David 178,54,technologie,ecoute musique coupé decalé
+Kouassi David 179,45,cuisine,achete livre
+Jean Ouattara 180,56,cuisine,achete casque audio
+Kouka Elie 181,37,cuisine,ecoute musique coupé decalé
+Kouassi David 182,54,cinema,like article tech
+Bamba Ibrahim 183,36,technologie,like article tech
+Yao Serge 184,21,lecture,ecoute musique coupé decalé
+Kouassi David 185,42,technologie,regarde video IA
+Jean Ouattara 186,55,cuisine,achete livre
+Jean Ouattara 187,30,lecture,regarde video IA
+Yao Serge 188,18,musique,ecoute musique coupé decalé
+Bamba Ibrahim 189,40,cuisine,regarde video fitness
+Yao Serge 190,38,gaming,ecoute musique coupé decalé
+Koffi Arnaud 191,53,voyage,regarde video fitness
+Koffi Arnaud 192,26,cinema,achete livre
+N'Dri Kevin 193,24,voyage,regarde video IA
+Yao Serge 194,28,cinema,achete livre
+N'Dri Kevin 195,25,voyage,regarde tutoriel Python
+Koffi Arnaud 196,28,gaming,regarde tutoriel Python
+N'Dri Kevin 197,48,fitness,achete casque audio
+Marc Konan 198,57,fitness,regarde tutoriel Python
+N'Dri Kevin 199,47,musique,regarde video IA
+Bamba Ibrahim 200,26,fitness,ecoute musique coupé decalé
+N'Dri Kevin 201,32,musique,achete livre
+Koffi Arnaud 202,50,voyage,commande garba
+Kouka Elie 203,59,technologie,achete livre
+Yao Serge 204,51,technologie,achete livre
+Marc Konan 205,35,musique,regarde tutoriel Python
+Bamba Ibrahim 206,23,musique,ecoute musique coupé decalé
+Koffi Arnaud 207,52,lecture,achete casque audio
+N'Dri Kevin 208,25,voyage,regarde video fitness
+N'Dri Kevin 209,27,voyage,regarde video fitness
+Yao Serge 210,36,cinema,achete casque audio
+Bamba Ibrahim 211,55,cinema,commande garba
+Bamba Ibrahim 212,46,cuisine,regarde video fitness
+Kouka Elie 213,18,gaming,achete casque audio
+Kouka Elie 214,46,gaming,achete casque audio
+Bamba Ibrahim 215,34,cuisine,regarde tutoriel Python
+Bamba Ibrahim 216,57,technologie,ecoute musique coupé decalé
+Marc Konan 217,48,cinema,commande garba
+Jean Ouattara 218,35,lecture,achete casque audio
+Jean Ouattara 219,44,technologie,regarde video IA
+Marc Konan 220,41,lecture,commande garba
+Kouka Elie 221,34,musique,achete livre
+N'Dri Kevin 222,36,cinema,commande garba
+N'Dri Kevin 223,23,technologie,ecoute musique coupé decalé
+Yao Serge 224,21,cinema,ecoute musique coupé decalé
+Kouka Elie 225,58,fitness,achete livre
+Yao Serge 226,32,lecture,achete livre
+Marc Konan 227,45,technologie,regarde tutoriel Python
+Kouka Elie 228,56,gaming,like article tech
+Jean Ouattara 229,24,voyage,like article tech
+Marc Konan 230,54,cinema,regarde tutoriel Python
+Kouassi David 231,59,voyage,commande garba
+Jean Ouattara 232,22,technologie,commande garba
+Kouassi David 233,46,gaming,achete livre
+N'Dri Kevin 234,46,musique,commande garba
+Jean Ouattara 235,53,cinema,commande garba
+Marc Konan 236,55,cinema,like article tech
+Kouka Elie 237,29,musique,commande garba
+Jean Ouattara 238,36,gaming,commande garba
+Jean Ouattara 239,19,gaming,ecoute musique coupé decalé
+Marc Konan 240,47,fitness,commande garba
+Marc Konan 241,43,musique,regarde video fitness
+Kouka Elie 242,45,cuisine,ecoute musique coupé decalé
+Marc Konan 243,41,technologie,regarde video fitness
+Kouassi David 244,58,cuisine,like article tech
+Kouassi David 245,35,cuisine,regarde tutoriel Python
+Bamba Ibrahim 246,57,musique,regarde video IA
+Kouassi David 247,34,cinema,regarde video fitness
+Kouka Elie 248,24,gaming,achete casque audio
+N'Dri Kevin 249,58,musique,achete livre
+Kouka Elie 250,33,fitness,regarde video IA
+Koffi Arnaud 251,37,technologie,achete livre
+Jean Ouattara 252,28,voyage,regarde video IA
+Koffi Arnaud 253,42,musique,regarde video fitness
+Koffi Arnaud 254,35,cinema,regarde video IA
+Marc Konan 255,18,cuisine,like article tech
+Bamba Ibrahim 256,60,voyage,achete casque audio
+N'Dri Kevin 257,43,cuisine,commande garba
+Marc Konan 258,38,musique,regarde video IA
+Marc Konan 259,19,cinema,ecoute musique coupé decalé
+Marc Konan 260,43,lecture,regarde tutoriel Python
+Bamba Ibrahim 261,36,fitness,achete casque audio
+Bamba Ibrahim 262,56,gaming,regarde video IA
+Koffi Arnaud 263,26,cinema,like article tech
+Kouka Elie 264,60,voyage,regarde tutoriel Python
+Kouassi David 265,46,cinema,regarde tutoriel Python
+Bamba Ibrahim 266,37,cinema,like article tech
+Yao Serge 267,20,cinema,like article tech
+Yao Serge 268,27,technologie,commande garba
+Yao Serge 269,53,technologie,regarde video fitness
+Yao Serge 270,47,cuisine,achete livre
+N'Dri Kevin 271,44,cinema,commande garba
+Bamba Ibrahim 272,37,gaming,ecoute musique coupé decalé
+Kouka Elie 273,49,technologie,achete livre
+Kouka Elie 274,39,fitness,like article tech
+Kouka Elie 275,55,cinema,regarde video IA
+N'Dri Kevin 276,40,cinema,ecoute musique coupé decalé
+Yao Serge 277,35,lecture,achete livre
+Jean Ouattara 278,21,voyage,regarde video IA
+Jean Ouattara 279,47,lecture,regarde tutoriel Python
+Kouassi David 280,27,cinema,commande garba
+Kouassi David 281,36,musique,regarde video IA
+N'Dri Kevin 282,47,cinema,regarde tutoriel Python
+N'Dri Kevin 283,40,musique,ecoute musique coupé decalé
+Bamba Ibrahim 284,23,technologie,regarde video IA
+N'Dri Kevin 285,41,technologie,achete livre
+Yao Serge 286,52,gaming,achete livre
+Marc Konan 287,35,fitness,regarde tutoriel Python
+Bamba Ibrahim 288,56,gaming,regarde video fitness
+Kouka Elie 289,44,musique,achete livre
+N'Dri Kevin 290,31,technologie,achete casque audio
+Kouassi David 291,50,musique,achete casque audio
+N'Dri Kevin 292,19,cinema,like article tech
+Marc Konan 293,40,cuisine,achete livre
+Marc Konan 294,59,voyage,commande garba
+Kouka Elie 295,57,voyage,regarde video IA
+Kouassi David 296,24,fitness,achete casque audio
+N'Dri Kevin 297,26,fitness,regarde tutoriel Python
+Marc Konan 298,59,technologie,regarde video fitness
+N'Dri Kevin 299,36,lecture,regarde tutoriel Python
+Kouassi David 300,58,voyage,achete casque audio
+Bamba Ibrahim 301,51,cuisine,regarde video fitness
+Koffi Arnaud 302,30,musique,regarde video fitness
+Jean Ouattara 303,33,voyage,achete livre
+Bamba Ibrahim 304,22,voyage,like article tech
+Kouassi David 305,26,lecture,regarde video IA
+Yao Serge 306,37,gaming,commande garba
+Yao Serge 307,22,gaming,regarde video IA
+Kouka Elie 308,47,gaming,commande garba
+Bamba Ibrahim 309,24,cuisine,achete livre
+N'Dri Kevin 310,20,gaming,achete livre
+Yao Serge 311,21,technologie,ecoute musique coupé decalé
+Marc Konan 312,20,technologie,regarde video fitness
+N'Dri Kevin 313,59,lecture,achete livre
+Yao Serge 314,56,gaming,ecoute musique coupé decalé
+Yao Serge 315,34,fitness,regarde tutoriel Python
+Kouka Elie 316,37,musique,regarde video IA
+Yao Serge 317,28,technologie,regarde video IA
+Kouka Elie 318,22,gaming,regarde video fitness
+Jean Ouattara 319,25,fitness,regarde video IA
+Bamba Ibrahim 320,21,lecture,achete casque audio
+Koffi Arnaud 321,33,lecture,regarde tutoriel Python
+Bamba Ibrahim 322,54,musique,regarde video IA
+Yao Serge 323,46,lecture,ecoute musique coupé decalé
+Jean Ouattara 324,51,fitness,achete casque audio
+Kouka Elie 325,49,lecture,regarde video IA
+Yao Serge 326,18,cinema,regarde tutoriel Python
+N'Dri Kevin 327,53,gaming,regarde video IA
+Marc Konan 328,43,voyage,achete livre
+Yao Serge 329,41,lecture,achete livre
+Jean Ouattara 330,24,lecture,like article tech
+Koffi Arnaud 331,31,cuisine,achete livre
+Jean Ouattara 332,41,gaming,ecoute musique coupé decalé
+Bamba Ibrahim 333,59,cinema,commande garba
+Bamba Ibrahim 334,22,cuisine,regarde video fitness
+Marc Konan 335,32,gaming,ecoute musique coupé decalé
+Jean Ouattara 336,40,cuisine,achete casque audio
+Kouka Elie 337,38,cinema,regarde tutoriel Python
+Kouassi David 338,38,gaming,regarde tutoriel Python
+Yao Serge 339,36,cuisine,commande garba
+Jean Ouattara 340,58,cinema,regarde video fitness
+N'Dri Kevin 341,18,gaming,regarde tutoriel Python
+Marc Konan 342,43,cinema,achete livre
+N'Dri Kevin 343,40,gaming,ecoute musique coupé decalé
+N'Dri Kevin 344,32,musique,regarde video IA
+Koffi Arnaud 345,52,technologie,regarde video IA
+Kouka Elie 346,31,gaming,regarde video fitness
+Kouassi David 347,34,fitness,regarde video IA
+Jean Ouattara 348,27,lecture,regarde tutoriel Python
+Kouka Elie 349,45,lecture,regarde video IA
+Kouka Elie 350,43,cuisine,achete livre
+N'Dri Kevin 351,51,gaming,achete livre
+Marc Konan 352,60,fitness,commande garba
+Bamba Ibrahim 353,56,cuisine,regarde video fitness
+Marc Konan 354,59,musique,ecoute musique coupé decalé
+Koffi Arnaud 355,43,technologie,regarde video IA
+Jean Ouattara 356,19,musique,regarde video fitness
+Jean Ouattara 357,49,cuisine,achete casque audio
+Kouka Elie 358,50,gaming,regarde video fitness
+Bamba Ibrahim 359,36,cinema,ecoute musique coupé decalé
+Yao Serge 360,49,cuisine,regarde video fitness
+Kouassi David 361,53,voyage,regarde tutoriel Python
+N'Dri Kevin 362,38,gaming,regarde video IA
+Marc Konan 363,20,cinema,like article tech
+Marc Konan 364,40,fitness,achete livre
+Kouassi David 365,31,cuisine,like article tech
+Kouassi David 366,32,technologie,like article tech
+Marc Konan 367,41,cinema,regarde tutoriel Python
+Bamba Ibrahim 368,55,lecture,commande garba
+Koffi Arnaud 369,34,technologie,regarde video IA
+Kouka Elie 370,41,musique,commande garba
+Marc Konan 371,59,fitness,regarde video IA
+N'Dri Kevin 372,29,technologie,commande garba
+Yao Serge 373,36,cuisine,like article tech
+Koffi Arnaud 374,53,fitness,achete casque audio
+Yao Serge 375,45,cinema,ecoute musique coupé decalé
+N'Dri Kevin 376,36,technologie,regarde tutoriel Python
+Jean Ouattara 377,36,cinema,regarde video fitness
+Marc Konan 378,57,cuisine,achete casque audio
+Marc Konan 379,48,cinema,regarde video IA
+Jean Ouattara 380,23,musique,achete livre
+Kouka Elie 381,48,voyage,regarde video fitness
+Yao Serge 382,35,cinema,achete casque audio
+Jean Ouattara 383,31,fitness,ecoute musique coupé decalé
+Koffi Arnaud 384,42,gaming,regarde tutoriel Python
+Bamba Ibrahim 385,34,lecture,achete livre
+Kouka Elie 386,26,lecture,like article tech
+Yao Serge 387,55,musique,commande garba
+Marc Konan 388,58,cinema,regarde video fitness
+Koffi Arnaud 389,26,cinema,ecoute musique coupé decalé
+Kouassi David 390,40,cuisine,achete livre
+Yao Serge 391,52,technologie,achete livre
+N'Dri Kevin 392,56,technologie,regarde tutoriel Python
+Yao Serge 393,37,gaming,regarde tutoriel Python
+Kouka Elie 394,41,cinema,ecoute musique coupé decalé
+Jean Ouattara 395,28,fitness,ecoute musique coupé decalé
+Yao Serge 396,22,gaming,achete casque audio
+Kouassi David 397,45,musique,commande garba
+Koffi Arnaud 398,28,cinema,commande garba
+Yao Serge 399,36,musique,like article tech
+Bamba Ibrahim 400,56,lecture,achete livre
+Jean Ouattara 401,23,voyage,regarde video fitness
+Kouka Elie 402,28,gaming,regarde tutoriel Python
+Kouka Elie 403,42,lecture,like article tech
+Koffi Arnaud 404,50,technologie,regarde video fitness
+Koffi Arnaud 405,26,cinema,commande garba
+Marc Konan 406,44,gaming,achete livre
+Kouassi David 407,51,voyage,commande garba
+Marc Konan 408,44,voyage,commande garba
+Jean Ouattara 409,41,technologie,like article tech
+N'Dri Kevin 410,48,voyage,regarde video fitness
+Koffi Arnaud 411,56,cinema,like article tech
+N'Dri Kevin 412,43,technologie,regarde video IA
+Jean Ouattara 413,54,technologie,achete casque audio
+Yao Serge 414,29,voyage,regarde video IA
+Marc Konan 415,26,cinema,ecoute musique coupé decalé
+Kouassi David 416,31,fitness,regarde video fitness
+N'Dri Kevin 417,51,musique,achete casque audio
+Jean Ouattara 418,43,lecture,commande garba
+Bamba Ibrahim 419,46,cuisine,regarde video IA
+Kouka Elie 420,46,cuisine,ecoute musique coupé decalé
+N'Dri Kevin 421,31,technologie,regarde video fitness
+Kouassi David 422,20,gaming,ecoute musique coupé decalé
+Marc Konan 423,50,lecture,regarde tutoriel Python
+Marc Konan 424,23,cuisine,regarde tutoriel Python
+Marc Konan 425,58,voyage,regarde video fitness
+Marc Konan 426,40,cinema,achete livre
+Marc Konan 427,51,cuisine,achete livre
+Yao Serge 428,54,musique,commande garba
+Kouka Elie 429,40,fitness,ecoute musique coupé decalé
+Marc Konan 430,20,technologie,regarde tutoriel Python
+Marc Konan 431,39,cuisine,commande garba
+N'Dri Kevin 432,59,cinema,achete livre
+N'Dri Kevin 433,45,gaming,like article tech
+Marc Konan 434,23,lecture,achete livre
+Yao Serge 435,18,lecture,achete livre
+N'Dri Kevin 436,27,cuisine,regarde video IA
+Yao Serge 437,57,gaming,commande garba
+Bamba Ibrahim 438,28,cuisine,achete livre
+Bamba Ibrahim 439,29,fitness,like article tech
+N'Dri Kevin 440,59,fitness,regarde video fitness
+N'Dri Kevin 441,50,voyage,achete casque audio
+Yao Serge 442,35,fitness,ecoute musique coupé decalé
+Kouka Elie 443,58,cinema,regarde video IA
+Bamba Ibrahim 444,30,voyage,regarde video IA
+Kouka Elie 445,25,cuisine,achete livre
+Kouka Elie 446,50,lecture,commande garba
+Kouassi David 447,50,gaming,like article tech
+Jean Ouattara 448,40,technologie,ecoute musique coupé decalé
+N'Dri Kevin 449,58,cuisine,ecoute musique coupé decalé
+N'Dri Kevin 450,43,voyage,regarde tutoriel Python
+N'Dri Kevin 451,33,fitness,achete casque audio
+Jean Ouattara 452,39,voyage,regarde video IA
+N'Dri Kevin 453,30,fitness,regarde video fitness
+Yao Serge 454,34,lecture,achete livre
+Koffi Arnaud 455,24,technologie,regarde tutoriel Python
+Kouassi David 456,51,musique,regarde video fitness
+Koffi Arnaud 457,46,gaming,regarde video fitness
+Jean Ouattara 458,19,voyage,regarde tutoriel Python
+Marc Konan 459,33,cinema,regarde video IA
+Jean Ouattara 460,55,cinema,like article tech
+Jean Ouattara 461,45,voyage,regarde video IA
+Koffi Arnaud 462,55,cuisine,regarde tutoriel Python
+N'Dri Kevin 463,32,gaming,regarde video IA
+Yao Serge 464,45,cuisine,like article tech
+N'Dri Kevin 465,36,lecture,ecoute musique coupé decalé
+Bamba Ibrahim 466,53,gaming,commande garba
+Jean Ouattara 467,55,lecture,commande garba
+Bamba Ibrahim 468,36,fitness,regarde video fitness
+Yao Serge 469,47,lecture,like article tech
+Yao Serge 470,42,fitness,achete casque audio
+Bamba Ibrahim 471,27,musique,achete livre
+Kouka Elie 472,52,cinema,regarde tutoriel Python
+Koffi Arnaud 473,28,gaming,regarde video IA
+Marc Konan 474,49,cinema,ecoute musique coupé decalé
+Koffi Arnaud 475,25,lecture,achete livre
+N'Dri Kevin 476,27,technologie,regarde tutoriel Python
+Jean Ouattara 477,34,cinema,ecoute musique coupé decalé
+Bamba Ibrahim 478,49,cinema,achete livre
+Bamba Ibrahim 479,56,musique,regarde tutoriel Python
+Yao Serge 480,49,fitness,regarde video IA
+Yao Serge 481,40,technologie,achete casque audio
+N'Dri Kevin 482,47,musique,achete livre
+Kouassi David 483,54,cuisine,regarde tutoriel Python
+Kouassi David 484,45,cinema,ecoute musique coupé decalé
+Kouassi David 485,25,lecture,regarde video fitness
+Marc Konan 486,31,cinema,regarde video IA
+Bamba Ibrahim 487,24,gaming,ecoute musique coupé decalé
+Yao Serge 488,23,gaming,regarde video IA
+Kouassi David 489,49,musique,regarde tutoriel Python
+Jean Ouattara 490,28,voyage,regarde tutoriel Python
+Yao Serge 491,35,musique,regarde tutoriel Python
+Kouka Elie 492,46,technologie,regarde video fitness
+Koffi Arnaud 493,35,cinema,regarde video fitness
+Jean Ouattara 494,55,cinema,regarde tutoriel Python
+N'Dri Kevin 495,30,cuisine,regarde video IA
+Yao Serge 496,46,cuisine,ecoute musique coupé decalé
+Kouassi David 497,43,gaming,achete casque audio
+Koffi Arnaud 498,43,technologie,achete livre
+Bamba Ibrahim 499,40,voyage,regarde video fitness
+Jean Ouattara 500,35,gaming,ecoute musique coupé decalé
+Koffi Arnaud 501,19,gaming,regarde video IA
+Kouka Elie 502,19,lecture,achete livre
+Kouka Elie 503,18,cuisine,like article tech
+Jean Ouattara 504,57,cinema,achete casque audio
+Yao Serge 505,38,cinema,commande garba
+Yao Serge 506,43,fitness,regarde video IA
+Yao Serge 507,31,lecture,achete casque audio
+Yao Serge 508,26,voyage,ecoute musique coupé decalé
+N'Dri Kevin 509,45,cinema,commande garba
+N'Dri Kevin 510,56,cinema,like article tech
+Jean Ouattara 511,49,lecture,like article tech
+Koffi Arnaud 512,45,lecture,like article tech
+Yao Serge 513,33,gaming,regarde video fitness
+N'Dri Kevin 514,42,lecture,regarde video fitness
+Kouassi David 515,33,gaming,commande garba
+Marc Konan 516,55,fitness,ecoute musique coupé decalé
+Jean Ouattara 517,54,musique,achete casque audio
+N'Dri Kevin 518,38,cinema,achete livre
+Yao Serge 519,34,gaming,ecoute musique coupé decalé
+N'Dri Kevin 520,22,lecture,regarde tutoriel Python
+Koffi Arnaud 521,19,voyage,achete casque audio
+N'Dri Kevin 522,49,lecture,regarde video IA
+Kouassi David 523,57,fitness,like article tech
+Bamba Ibrahim 524,47,fitness,ecoute musique coupé decalé
+Yao Serge 525,36,musique,achete livre
+Bamba Ibrahim 526,29,musique,achete casque audio
+Koffi Arnaud 527,29,fitness,achete casque audio
+Jean Ouattara 528,31,lecture,regarde video IA
+N'Dri Kevin 529,22,musique,regarde tutoriel Python
+Marc Konan 530,26,lecture,regarde video IA
+Marc Konan 531,28,cuisine,achete casque audio
+Kouka Elie 532,40,cinema,regarde tutoriel Python
+Jean Ouattara 533,22,musique,regarde tutoriel Python
+N'Dri Kevin 534,22,gaming,achete livre
+N'Dri Kevin 535,34,cuisine,regarde tutoriel Python
+Yao Serge 536,33,musique,like article tech
+Kouka Elie 537,42,lecture,achete livre
+Kouassi David 538,56,lecture,regarde video fitness
+Kouka Elie 539,41,technologie,like article tech
+Yao Serge 540,29,gaming,regarde video IA
+Jean Ouattara 541,24,cinema,regarde video IA
+Kouka Elie 542,33,cinema,ecoute musique coupé decalé
+Jean Ouattara 543,22,cuisine,regarde video IA
+Marc Konan 544,25,cuisine,regarde video IA
+Marc Konan 545,19,fitness,ecoute musique coupé decalé
+Bamba Ibrahim 546,37,voyage,regarde video fitness
+Yao Serge 547,20,musique,achete livre
+Jean Ouattara 548,46,musique,ecoute musique coupé decalé
+Kouka Elie 549,52,gaming,commande garba
+Jean Ouattara 550,60,technologie,achete livre
+Yao Serge 551,59,technologie,achete casque audio
+Kouka Elie 552,44,musique,achete casque audio
+Jean Ouattara 553,55,voyage,like article tech
+Kouassi David 554,29,cinema,regarde video fitness
+N'Dri Kevin 555,18,technologie,achete livre
+Marc Konan 556,48,musique,regarde tutoriel Python
+N'Dri Kevin 557,37,fitness,like article tech
+Yao Serge 558,44,technologie,ecoute musique coupé decalé
+N'Dri Kevin 559,25,fitness,regarde tutoriel Python
+Kouka Elie 560,47,lecture,achete livre
+Kouassi David 561,58,gaming,regarde tutoriel Python
+Marc Konan 562,36,cuisine,regarde tutoriel Python
+Marc Konan 563,23,cuisine,like article tech
+Bamba Ibrahim 564,53,lecture,ecoute musique coupé decalé
+Kouassi David 565,27,musique,like article tech
+Kouassi David 566,28,lecture,ecoute musique coupé decalé
+Koffi Arnaud 567,26,fitness,achete livre
+Bamba Ibrahim 568,29,fitness,regarde tutoriel Python
+Bamba Ibrahim 569,26,fitness,ecoute musique coupé decalé
+N'Dri Kevin 570,54,technologie,commande garba
+Bamba Ibrahim 571,56,voyage,achete casque audio
+Kouassi David 572,25,cuisine,like article tech
+Koffi Arnaud 573,36,fitness,ecoute musique coupé decalé
+Bamba Ibrahim 574,46,gaming,ecoute musique coupé decalé
+Kouka Elie 575,34,gaming,achete casque audio
+Kouka Elie 576,20,musique,regarde video IA
+Yao Serge 577,27,fitness,achete livre
+Marc Konan 578,57,gaming,achete casque audio
+Bamba Ibrahim 579,19,gaming,regarde video fitness
+Marc Konan 580,31,cinema,achete livre
+Bamba Ibrahim 581,54,fitness,regarde video fitness
+N'Dri Kevin 582,42,musique,ecoute musique coupé decalé
+N'Dri Kevin 583,56,fitness,regarde video fitness
+Marc Konan 584,22,voyage,regarde tutoriel Python
+Bamba Ibrahim 585,50,gaming,achete casque audio
+Jean Ouattara 586,59,cinema,regarde video fitness
+N'Dri Kevin 587,21,lecture,ecoute musique coupé decalé
+Kouassi David 588,21,musique,achete livre
+Marc Konan 589,22,cuisine,regarde tutoriel Python
+Koffi Arnaud 590,54,lecture,regarde video fitness
+Kouassi David 591,18,lecture,ecoute musique coupé decalé
+Bamba Ibrahim 592,31,lecture,achete livre
+Bamba Ibrahim 593,21,cuisine,ecoute musique coupé decalé
+Marc Konan 594,22,voyage,like article tech
+Koffi Arnaud 595,20,gaming,achete livre
+N'Dri Kevin 596,36,lecture,commande garba
+Jean Ouattara 597,38,technologie,ecoute musique coupé decalé
+Koffi Arnaud 598,28,musique,regarde video IA
+N'Dri Kevin 599,26,musique,commande garba
+Koffi Arnaud 600,42,fitness,ecoute musique coupé decalé
+Jean Ouattara 601,22,cuisine,regarde video fitness
+Koffi Arnaud 602,60,cuisine,regarde tutoriel Python
+Jean Ouattara 603,36,musique,achete casque audio
+Koffi Arnaud 604,27,cinema,regarde video fitness
+Kouka Elie 605,46,technologie,achete casque audio
+Jean Ouattara 606,52,gaming,like article tech
+Koffi Arnaud 607,55,gaming,ecoute musique coupé decalé
+Koffi Arnaud 608,39,cinema,like article tech
+Yao Serge 609,53,gaming,achete casque audio
+Yao Serge 610,29,technologie,regarde video fitness
+Kouka Elie 611,31,lecture,regarde tutoriel Python
+Kouassi David 612,34,musique,like article tech
+Koffi Arnaud 613,39,musique,achete casque audio
+Jean Ouattara 614,53,technologie,regarde video IA
+Marc Konan 615,40,cuisine,ecoute musique coupé decalé
+Koffi Arnaud 616,26,technologie,regarde tutoriel Python
+Marc Konan 617,51,voyage,ecoute musique coupé decalé
+Bamba Ibrahim 618,23,cinema,regarde tutoriel Python
+Jean Ouattara 619,34,musique,ecoute musique coupé decalé
+Marc Konan 620,31,gaming,ecoute musique coupé decalé
+N'Dri Kevin 621,59,gaming,commande garba
+N'Dri Kevin 622,53,musique,achete livre
+Jean Ouattara 623,43,cuisine,ecoute musique coupé decalé
+N'Dri Kevin 624,45,musique,regarde video IA
+Yao Serge 625,37,fitness,like article tech
+Bamba Ibrahim 626,50,lecture,ecoute musique coupé decalé
+Kouka Elie 627,58,technologie,commande garba
+Marc Konan 628,30,lecture,regarde video fitness
+Kouassi David 629,55,lecture,achete livre
+Yao Serge 630,44,musique,regarde video fitness
+Marc Konan 631,21,technologie,regarde video fitness
+Koffi Arnaud 632,29,cinema,regarde video fitness
+Kouassi David 633,47,cuisine,like article tech
+Koffi Arnaud 634,46,gaming,regarde video fitness
+Yao Serge 635,21,musique,regarde tutoriel Python
+Koffi Arnaud 636,57,gaming,achete livre
+Yao Serge 637,42,voyage,achete casque audio
+Marc Konan 638,51,voyage,ecoute musique coupé decalé
+Bamba Ibrahim 639,22,gaming,achete casque audio
+Koffi Arnaud 640,57,fitness,commande garba
+Marc Konan 641,20,fitness,regarde video fitness
+Kouassi David 642,42,technologie,regarde tutoriel Python
+Koffi Arnaud 643,51,voyage,achete casque audio
+Bamba Ibrahim 644,51,cinema,ecoute musique coupé decalé
+Koffi Arnaud 645,23,gaming,ecoute musique coupé decalé
+Jean Ouattara 646,49,musique,achete livre
+Bamba Ibrahim 647,33,voyage,achete livre
+Marc Konan 648,41,lecture,achete casque audio
+Jean Ouattara 649,23,musique,regarde video IA
+Koffi Arnaud 650,26,voyage,regarde tutoriel Python
+Jean Ouattara 651,51,cuisine,regarde video IA
+Kouassi David 652,47,cuisine,achete casque audio
+Marc Konan 653,24,cuisine,regarde video IA
+Yao Serge 654,33,fitness,achete livre
+Kouassi David 655,35,technologie,ecoute musique coupé decalé
+Kouka Elie 656,22,cuisine,achete livre
+Kouka Elie 657,30,cinema,achete casque audio
+Marc Konan 658,50,technologie,commande garba
+Kouka Elie 659,40,fitness,regarde video fitness
+N'Dri Kevin 660,39,cuisine,regarde video IA
+Kouassi David 661,48,musique,ecoute musique coupé decalé
+Koffi Arnaud 662,22,cuisine,commande garba
+Yao Serge 663,53,voyage,commande garba
+Kouka Elie 664,43,cinema,regarde video fitness
+Kouka Elie 665,55,fitness,regarde video IA
+N'Dri Kevin 666,41,cinema,regarde tutoriel Python
+Kouassi David 667,60,gaming,regarde video IA
+Koffi Arnaud 668,56,voyage,commande garba
+Kouassi David 669,58,lecture,regarde video fitness
+Bamba Ibrahim 670,37,fitness,commande garba
+Kouka Elie 671,45,technologie,regarde tutoriel Python
+Kouassi David 672,44,gaming,commande garba
+Kouka Elie 673,54,cuisine,regarde video fitness
+Jean Ouattara 674,30,technologie,regarde video fitness
+Kouassi David 675,33,cinema,ecoute musique coupé decalé
+Yao Serge 676,32,voyage,regarde video fitness
+N'Dri Kevin 677,27,musique,achete casque audio
+Kouassi David 678,56,voyage,regarde tutoriel Python
+Kouassi David 679,25,cuisine,like article tech
+Marc Konan 680,18,cuisine,regarde video fitness
+Kouka Elie 681,45,voyage,regarde video fitness
+Kouassi David 682,50,voyage,achete casque audio
+N'Dri Kevin 683,52,voyage,achete casque audio
+Jean Ouattara 684,32,lecture,like article tech
+Marc Konan 685,34,technologie,regarde tutoriel Python
+Yao Serge 686,38,voyage,regarde video fitness
+Kouassi David 687,46,cuisine,achete casque audio
+N'Dri Kevin 688,46,fitness,like article tech
+N'Dri Kevin 689,37,cuisine,commande garba
+N'Dri Kevin 690,47,cinema,achete casque audio
+Yao Serge 691,19,musique,regarde tutoriel Python
+Kouka Elie 692,42,voyage,achete livre
+N'Dri Kevin 693,45,musique,regarde video fitness
+Marc Konan 694,34,gaming,like article tech
+Bamba Ibrahim 695,57,cinema,achete casque audio
+Bamba Ibrahim 696,35,cinema,ecoute musique coupé decalé
+Kouka Elie 697,21,musique,commande garba
+Yao Serge 698,43,gaming,achete casque audio
+Bamba Ibrahim 699,59,cinema,regarde video fitness
+Marc Konan 700,50,musique,achete livre
+Kouassi David 701,22,voyage,like article tech
+Yao Serge 702,39,cinema,achete casque audio
+Kouka Elie 703,20,fitness,regarde video IA
+Kouassi David 704,45,fitness,regarde tutoriel Python
+Bamba Ibrahim 705,25,technologie,regarde video IA
+Jean Ouattara 706,39,cuisine,like article tech
+Kouassi David 707,29,fitness,ecoute musique coupé decalé
+Bamba Ibrahim 708,51,lecture,achete livre
+Kouassi David 709,28,voyage,regarde tutoriel Python
+Marc Konan 710,39,technologie,regarde video IA
+Jean Ouattara 711,46,voyage,ecoute musique coupé decalé
+Marc Konan 712,39,lecture,achete livre
+Kouka Elie 713,60,fitness,like article tech
+Kouassi David 714,44,musique,achete livre
+Kouassi David 715,31,fitness,commande garba
+Bamba Ibrahim 716,57,musique,regarde video fitness
+N'Dri Kevin 717,42,voyage,like article tech
+Koffi Arnaud 718,41,musique,regarde tutoriel Python
+Kouassi David 719,39,gaming,achete livre
+Kouassi David 720,28,cuisine,like article tech
+Jean Ouattara 721,26,lecture,commande garba
+Koffi Arnaud 722,45,technologie,regarde video IA
+Yao Serge 723,18,technologie,achete livre
+Jean Ouattara 724,40,cuisine,achete casque audio
+Koffi Arnaud 725,33,cinema,like article tech
+Kouka Elie 726,40,gaming,achete casque audio
+Kouka Elie 727,50,gaming,ecoute musique coupé decalé
+Jean Ouattara 728,53,musique,commande garba
+Marc Konan 729,50,fitness,achete livre
+Jean Ouattara 730,39,fitness,ecoute musique coupé decalé
+Kouassi David 731,39,cuisine,achete livre
+Kouassi David 732,49,voyage,achete livre
+Jean Ouattara 733,21,technologie,ecoute musique coupé decalé
+Bamba Ibrahim 734,38,gaming,commande garba
+Jean Ouattara 735,29,lecture,achete casque audio
+Marc Konan 736,59,voyage,like article tech
+Yao Serge 737,56,gaming,regarde video IA
+N'Dri Kevin 738,29,fitness,achete casque audio
+Bamba Ibrahim 739,42,cinema,achete casque audio
+Marc Konan 740,54,lecture,commande garba
+N'Dri Kevin 741,18,technologie,regarde video IA
+N'Dri Kevin 742,32,fitness,ecoute musique coupé decalé
+Kouka Elie 743,45,musique,regarde video IA
+Jean Ouattara 744,51,voyage,commande garba
+Marc Konan 745,48,voyage,regarde video IA
+Koffi Arnaud 746,51,cuisine,commande garba
+Bamba Ibrahim 747,44,lecture,commande garba
+N'Dri Kevin 748,20,cinema,achete livre
+Jean Ouattara 749,25,gaming,regarde tutoriel Python
+Jean Ouattara 750,28,voyage,commande garba
+N'Dri Kevin 751,34,fitness,regarde video fitness
+Bamba Ibrahim 752,27,cinema,regarde video fitness
+Kouka Elie 753,21,technologie,like article tech
+N'Dri Kevin 754,38,cuisine,regarde video fitness
+N'Dri Kevin 755,20,cuisine,achete livre
+Koffi Arnaud 756,48,gaming,regarde tutoriel Python
+Bamba Ibrahim 757,21,musique,regarde tutoriel Python
+Jean Ouattara 758,54,cuisine,regarde video IA
+Jean Ouattara 759,26,fitness,regarde tutoriel Python
+Jean Ouattara 760,40,lecture,regarde video IA
+Bamba Ibrahim 761,32,fitness,commande garba
+Jean Ouattara 762,37,technologie,ecoute musique coupé decalé
+Yao Serge 763,25,technologie,commande garba
+Marc Konan 764,49,cinema,achete casque audio
+Marc Konan 765,60,lecture,regarde video fitness
+Yao Serge 766,50,technologie,like article tech
+Kouassi David 767,31,musique,regarde video IA
+Kouka Elie 768,26,cuisine,regarde video fitness
+Kouka Elie 769,22,musique,regarde tutoriel Python
+Jean Ouattara 770,57,technologie,regarde video fitness
+Yao Serge 771,50,lecture,commande garba
+Jean Ouattara 772,22,lecture,ecoute musique coupé decalé
+Kouka Elie 773,31,cuisine,regarde video fitness
+Marc Konan 774,59,gaming,regarde tutoriel Python
+Koffi Arnaud 775,21,musique,regarde tutoriel Python
+Bamba Ibrahim 776,48,technologie,regarde video fitness
+Kouka Elie 777,18,cuisine,ecoute musique coupé decalé
+Bamba Ibrahim 778,33,technologie,regarde video fitness
+Marc Konan 779,39,musique,commande garba
+N'Dri Kevin 780,36,voyage,regarde video IA
+Kouka Elie 781,33,cuisine,regarde tutoriel Python
+Bamba Ibrahim 782,29,musique,regarde tutoriel Python
+Kouka Elie 783,43,voyage,like article tech
+Bamba Ibrahim 784,34,cinema,ecoute musique coupé decalé
+Koffi Arnaud 785,50,fitness,regarde video IA
+Kouassi David 786,48,fitness,regarde video IA
+Kouassi David 787,40,gaming,ecoute musique coupé decalé
+Kouka Elie 788,57,cinema,regarde video IA
+Koffi Arnaud 789,34,gaming,achete casque audio
+Kouka Elie 790,56,musique,ecoute musique coupé decalé
+Yao Serge 791,54,fitness,commande garba
+Koffi Arnaud 792,50,musique,commande garba
+Jean Ouattara 793,56,voyage,regarde video fitness
+N'Dri Kevin 794,20,musique,achete casque audio
+Kouka Elie 795,20,cinema,regarde tutoriel Python
+Kouka Elie 796,18,voyage,commande garba
+Jean Ouattara 797,53,technologie,regarde video IA
+Yao Serge 798,48,lecture,regarde tutoriel Python
+Kouka Elie 799,39,gaming,ecoute musique coupé decalé
+Jean Ouattara 800,26,lecture,achete casque audio
+Kouassi David 801,43,cinema,ecoute musique coupé decalé
+Kouassi David 802,56,gaming,regarde video fitness
+Bamba Ibrahim 803,58,fitness,achete casque audio
+Yao Serge 804,48,gaming,regarde video IA
+Kouka Elie 805,21,lecture,ecoute musique coupé decalé
+N'Dri Kevin 806,43,technologie,commande garba
+Marc Konan 807,46,cinema,regarde tutoriel Python
+Kouassi David 808,20,lecture,like article tech
+Yao Serge 809,56,cinema,regarde tutoriel Python
+Bamba Ibrahim 810,23,gaming,commande garba
+Koffi Arnaud 811,38,cuisine,regarde tutoriel Python
+Marc Konan 812,44,lecture,like article tech
+Yao Serge 813,28,technologie,regarde video IA
+Kouka Elie 814,24,cinema,regarde tutoriel Python
+Bamba Ibrahim 815,25,cinema,commande garba
+Yao Serge 816,40,cinema,commande garba
+Koffi Arnaud 817,45,musique,regarde tutoriel Python
+Jean Ouattara 818,59,cinema,like article tech
+Marc Konan 819,33,gaming,regarde video fitness
+Koffi Arnaud 820,60,cuisine,regarde video IA
+Yao Serge 821,28,fitness,regarde tutoriel Python
+Jean Ouattara 822,25,gaming,commande garba
+Bamba Ibrahim 823,35,technologie,achete livre
+Bamba Ibrahim 824,52,lecture,achete casque audio
+Kouka Elie 825,43,cuisine,regarde video IA
+Bamba Ibrahim 826,57,gaming,achete livre
+Koffi Arnaud 827,55,cinema,like article tech
+Yao Serge 828,27,lecture,regarde video fitness
+Kouassi David 829,60,musique,regarde tutoriel Python
+Marc Konan 830,41,lecture,regarde tutoriel Python
+Bamba Ibrahim 831,38,musique,commande garba
+Jean Ouattara 832,38,technologie,commande garba
+N'Dri Kevin 833,47,musique,regarde tutoriel Python
+Yao Serge 834,41,cinema,like article tech
+N'Dri Kevin 835,38,voyage,like article tech
+Yao Serge 836,35,fitness,achete livre
+N'Dri Kevin 837,50,fitness,regarde video IA
+Kouka Elie 838,60,cuisine,regarde video fitness
+Yao Serge 839,28,cuisine,regarde video fitness
+Marc Konan 840,45,fitness,regarde video IA
+Kouassi David 841,20,musique,regarde video IA
+Koffi Arnaud 842,25,voyage,regarde tutoriel Python
+Kouassi David 843,48,gaming,like article tech
+N'Dri Kevin 844,47,lecture,ecoute musique coupé decalé
+Jean Ouattara 845,28,voyage,regarde tutoriel Python
+Bamba Ibrahim 846,44,lecture,regarde video IA
+Jean Ouattara 847,40,technologie,achete casque audio
+Marc Konan 848,54,musique,regarde tutoriel Python
+N'Dri Kevin 849,18,cinema,ecoute musique coupé decalé
+Jean Ouattara 850,51,technologie,regarde tutoriel Python
+N'Dri Kevin 851,50,gaming,regarde video IA
+Yao Serge 852,48,technologie,achete casque audio
+Marc Konan 853,54,musique,regarde tutoriel Python
+Bamba Ibrahim 854,49,fitness,regarde tutoriel Python
+Bamba Ibrahim 855,34,cuisine,regarde tutoriel Python
+Marc Konan 856,44,fitness,achete casque audio
+Jean Ouattara 857,55,cuisine,regarde video fitness
+Bamba Ibrahim 858,26,cuisine,ecoute musique coupé decalé
+Kouka Elie 859,50,technologie,achete casque audio
+Koffi Arnaud 860,40,musique,regarde tutoriel Python
+N'Dri Kevin 861,29,musique,ecoute musique coupé decalé
+Kouassi David 862,19,cinema,achete livre
+Kouassi David 863,43,technologie,achete livre
+N'Dri Kevin 864,19,musique,achete livre
+Kouassi David 865,30,technologie,ecoute musique coupé decalé
+Bamba Ibrahim 866,27,technologie,achete livre
+Marc Konan 867,23,cuisine,regarde video IA
+Yao Serge 868,57,fitness,regarde video IA
+Koffi Arnaud 869,20,musique,achete casque audio
+Bamba Ibrahim 870,18,cinema,achete livre
+Koffi Arnaud 871,25,fitness,achete livre
+Yao Serge 872,41,fitness,achete casque audio
+Kouka Elie 873,30,voyage,achete livre
+Kouka Elie 874,41,fitness,ecoute musique coupé decalé
+Koffi Arnaud 875,56,voyage,achete livre
+Koffi Arnaud 876,24,cinema,achete livre
+Bamba Ibrahim 877,51,musique,like article tech
+Yao Serge 878,23,technologie,regarde tutoriel Python
+Koffi Arnaud 879,18,technologie,achete livre
+Jean Ouattara 880,46,gaming,achete casque audio
+Kouassi David 881,35,lecture,achete casque audio
+Jean Ouattara 882,30,musique,ecoute musique coupé decalé
+Yao Serge 883,49,voyage,regarde video fitness
+Yao Serge 884,49,voyage,like article tech
+Kouassi David 885,18,technologie,commande garba
+Jean Ouattara 886,49,voyage,commande garba
+N'Dri Kevin 887,58,musique,regarde tutoriel Python
+Koffi Arnaud 888,42,gaming,regarde video IA
+Kouka Elie 889,29,lecture,regarde tutoriel Python
+Bamba Ibrahim 890,54,musique,regarde tutoriel Python
+Kouka Elie 891,33,lecture,commande garba
+Koffi Arnaud 892,35,cinema,ecoute musique coupé decalé
+Yao Serge 893,45,lecture,commande garba
+Jean Ouattara 894,29,lecture,commande garba
+Kouassi David 895,34,technologie,ecoute musique coupé decalé
+Bamba Ibrahim 896,47,gaming,regarde video IA
+Marc Konan 897,20,voyage,regarde video fitness
+N'Dri Kevin 898,19,gaming,achete casque audio
+Marc Konan 899,56,gaming,ecoute musique coupé decalé
+Koffi Arnaud 900,22,fitness,commande garba
+N'Dri Kevin 901,35,lecture,like article tech
+Kouka Elie 902,56,cuisine,ecoute musique coupé decalé
+Marc Konan 903,53,lecture,ecoute musique coupé decalé
+Koffi Arnaud 904,20,fitness,achete livre
+N'Dri Kevin 905,36,lecture,like article tech
+Kouka Elie 906,42,technologie,commande garba
+N'Dri Kevin 907,21,lecture,regarde tutoriel Python
+Kouka Elie 908,19,gaming,regarde video IA
+Kouka Elie 909,57,voyage,regarde video fitness
+N'Dri Kevin 910,51,musique,achete casque audio
+N'Dri Kevin 911,45,musique,achete livre
+Koffi Arnaud 912,57,voyage,achete casque audio
+Bamba Ibrahim 913,42,lecture,regarde video fitness
+Kouka Elie 914,46,fitness,ecoute musique coupé decalé
+Marc Konan 915,20,voyage,like article tech
+Kouka Elie 916,18,fitness,like article tech
+Kouka Elie 917,51,technologie,achete casque audio
+N'Dri Kevin 918,18,cuisine,like article tech
+Yao Serge 919,50,musique,regarde tutoriel Python
+Kouassi David 920,33,gaming,regarde video IA
+Bamba Ibrahim 921,38,fitness,commande garba
+Bamba Ibrahim 922,23,technologie,achete casque audio
+N'Dri Kevin 923,29,technologie,regarde video IA
+Yao Serge 924,34,technologie,like article tech
+Marc Konan 925,33,voyage,like article tech
+Marc Konan 926,28,cuisine,like article tech
+Yao Serge 927,18,technologie,regarde video IA
+Yao Serge 928,38,cuisine,regarde video fitness
+Kouassi David 929,53,technologie,regarde video fitness
+Koffi Arnaud 930,46,voyage,commande garba
+N'Dri Kevin 931,49,lecture,regarde video fitness
+Marc Konan 932,22,voyage,regarde video IA
+Kouassi David 933,54,gaming,achete livre
+Kouassi David 934,25,cinema,achete livre
+Yao Serge 935,35,gaming,regarde video fitness
+Marc Konan 936,56,cuisine,achete livre
+Kouka Elie 937,45,gaming,regarde video IA
+Yao Serge 938,54,fitness,achete livre
+Kouka Elie 939,48,cuisine,achete casque audio
+N'Dri Kevin 940,36,voyage,achete casque audio
+Kouassi David 941,34,cinema,commande garba
+Yao Serge 942,55,voyage,achete livre
+Kouassi David 943,50,lecture,like article tech
+Koffi Arnaud 944,58,gaming,regarde video fitness
+N'Dri Kevin 945,22,voyage,commande garba
+Koffi Arnaud 946,57,cinema,ecoute musique coupé decalé
+Kouassi David 947,40,technologie,commande garba
+Kouassi David 948,25,musique,regarde video fitness
+Yao Serge 949,32,cinema,ecoute musique coupé decalé
+N'Dri Kevin 950,28,cuisine,like article tech
+Yao Serge 951,32,technologie,achete livre
+N'Dri Kevin 952,31,lecture,regarde video IA
+Kouassi David 953,34,musique,achete livre
+Kouassi David 954,45,technologie,commande garba
+Koffi Arnaud 955,34,voyage,ecoute musique coupé decalé
+Kouka Elie 956,52,cuisine,achete casque audio
+Bamba Ibrahim 957,33,fitness,commande garba
+Koffi Arnaud 958,46,technologie,regarde video fitness
+Marc Konan 959,37,lecture,regarde video fitness
+Kouka Elie 960,19,lecture,regarde tutoriel Python
+N'Dri Kevin 961,52,fitness,regarde video IA
+Jean Ouattara 962,58,gaming,regarde tutoriel Python
+Bamba Ibrahim 963,51,voyage,like article tech
+Kouka Elie 964,34,musique,regarde video IA
+Marc Konan 965,60,voyage,regarde video IA
+N'Dri Kevin 966,59,cinema,regarde video fitness
+Kouassi David 967,35,technologie,regarde video fitness
+Kouka Elie 968,21,cinema,commande garba
+Kouassi David 969,38,gaming,regarde video fitness
+Bamba Ibrahim 970,60,lecture,achete casque audio
+Bamba Ibrahim 971,33,gaming,achete casque audio
+Koffi Arnaud 972,49,fitness,achete livre
+Yao Serge 973,35,cuisine,regarde video IA
+Kouka Elie 974,48,musique,regarde video fitness
+Marc Konan 975,50,voyage,regarde tutoriel Python
+Yao Serge 976,31,lecture,like article tech
+Bamba Ibrahim 977,49,cinema,ecoute musique coupé decalé
+Koffi Arnaud 978,24,cinema,regarde video fitness
+Bamba Ibrahim 979,36,fitness,regarde video fitness
+Koffi Arnaud 980,32,fitness,achete livre
+Kouka Elie 981,33,technologie,achete casque audio
+Koffi Arnaud 982,21,cuisine,like article tech
+Bamba Ibrahim 983,49,cinema,regarde tutoriel Python
+N'Dri Kevin 984,54,voyage,regarde video IA
+Bamba Ibrahim 985,23,cuisine,like article tech
+Marc Konan 986,31,technologie,regarde video IA
+Jean Ouattara 987,60,musique,achete livre
+Yao Serge 988,44,cuisine,commande garba
+N'Dri Kevin 989,26,cuisine,regarde video fitness
+Kouka Elie 990,19,cuisine,achete casque audio
+Marc Konan 991,57,musique,commande garba
+Marc Konan 992,39,lecture,achete livre
+Marc Konan 993,27,cuisine,achete casque audio
+Koffi Arnaud 994,20,lecture,achete livre
+Jean Ouattara 995,26,cuisine,regarde video fitness
+Yao Serge 996,54,technologie,regarde video IA
+Kouassi David 997,58,cuisine,like article tech
+N'Dri Kevin 998,31,cuisine,ecoute musique coupé decalé
+Koffi Arnaud 999,44,lecture,achete casque audio
